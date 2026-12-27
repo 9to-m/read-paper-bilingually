@@ -1,58 +1,68 @@
-# 论文双栏阅读 · Read Paper Bilingually
+# Read Paper Bilingually
 
-左栏保留原文，右栏用你选的语言。适合一边读论文，一边核对公式、图表和专业术语。
+Read a paper in your chosen language with the original in view. Each PDF spread pairs one source page with its translation. The offline HTML reader keeps corresponding paragraphs together as you scroll.
 
-**[两页图文指南](docs/Paper_Reading_Guide.pdf)**　·　[英日双栏 PDF](docs/sample.en-ja.pdf)　·　[英阿离线网页](docs/sample.en-ar.html)　·　[技能文件](read-paper-bilingually/SKILL.md)
+[Illustrated guide](docs/Paper_Reading_Guide.pdf) · [English–Chinese PDF](docs/sample.en-zh.pdf) · [Offline HTML](docs/sample.en-zh.html) · [Skill instructions](read-paper-bilingually/SKILL.md)
 
-> @论文双栏阅读 把这篇英文论文译成日语，保留公式编号和图表，输出双栏 PDF。
+## Try it with one page
 
-![英文原文和日语译文并排的示例。两边的公式（1）、能量曲线和图注在同一高度。](docs/pdf-preview.png)
+Upload [the English sample](docs/source-en.pdf), select the skill and use this prompt.
 
-先看公式（1），再看曲线最低处的橙色点。两栏的符号、坐标和数值一致，左侧的 Fig. 1 在右侧对应「図 1」。这页是为演示创作的量子力学短文，可以用[英文原页](docs/source-en.pdf)试读。
+> Translate this page into Simplified Chinese. Keep the English original on the left and the translation on the right. Preserve the graph, equation numbers and figure captions. Give me a bilingual PDF.
 
-## 第一次使用
+![A PDF spread shows the English description of a two-level system on the left and its Simplified Chinese translation on the right. Equation (1) and the graph line up across the spread.](docs/pdf-preview.png)
 
-1. 下载仓库，解压后保留整个 [read-paper-bilingually](read-paper-bilingually/) 文件夹。它包含技能说明、排版脚本和网页模板。
-2. 在支持自定义技能的环境里导入该文件夹。若通过对话安装，可以单独压缩这个文件夹，上传后说“请安装这个技能，名称为论文双栏阅读”。已经安装的读者可直接使用。
-3. 上传 PDF、DOCX 或粘贴文章。在对话中选择 **@论文双栏阅读**，写明目标语言。支持技能名称的客户端也可以输入 `$read-paper-bilingually`。
+Follow the orange dot in Figure 1. Both curves reach their minimum at θ = 0. The English and Chinese captions describe the same point, and the equation above each plot keeps its original number.
 
-**什么时候选语言？** 在生成时选。当前指令优先，其次沿用同一阅读任务中已经明确选定的语言或明确设置的偏好。目标语言不明时会先询问。想换语言，直接追加“再做一份西班牙语版”。
+## Get started
 
-| 阅读需求 | 可以直接接在技能名后面的指令 |
+1. Download this repository and extract it. Import the **[read-paper-bilingually](read-paper-bilingually/)** folder into a client that supports custom skills. Keep the scripts and assets inside the folder. If your client expects a ZIP, compress just that folder.
+2. Select the skill or invoke `$read-paper-bilingually` in clients that support this syntax. Attach a PDF or DOCX, or paste the text.
+3. Name your target language and choose PDF, offline HTML or both. PDF is the default. If you have already chosen a language for the current task, the skill can reuse it. Otherwise, it asks before translating.
+
+Choose the language when you request the translation. To change it later, ask for a new copy in another language.
+
+| What you want | What to ask |
 | --- | --- |
-| 先试读 | 先做第 1–3 页，右栏用简体中文。 |
-| 用地区版本 | 译成繁體中文（臺灣），保留英文术语。 |
-| 批注单独选语言 | 正文译成法语，用中文标出定理的假设和结论。 |
-| 一文多译 | 分别译成日语和德语，各生成一份双栏 PDF。 |
-| 同时要两种格式 | 译成巴西葡萄牙语（pt-BR），同时输出 PDF 和离线 HTML。 |
+| A short preview | Translate pages 1–3 into Simplified Chinese. |
+| A regional variety | Use Traditional Chinese as written in Taiwan. Keep English technical terms in parentheses. |
+| Notes in a different language | Translate the paper into French. Explain the assumptions of each theorem in English. |
+| Two translations | Make separate Japanese and German PDFs, each paired with the original. |
+| Both formats | Translate into Brazilian Portuguese (pt-BR) and give me both PDF and HTML. |
 
-## PDF 和离线网页怎么选
+## Read by paragraph
 
-**PDF 适合逐页精读。** 每个原始页面对应一张左右对照页，适合对着图表做批注。已有批注会保留外观，建议留好可继续编辑的原始文件。
+Download the [HTML example](docs/sample.en-zh.html) and open it in a browser. The graph is embedded, so you can read it offline. The labels stay visible as you scroll, and each new pair starts on the same line even when one language takes more space.
 
-**HTML 适合逐段阅读。** 下载 [sample.en-ar.html](docs/sample.en-ar.html) 后在浏览器打开。英文在左，阿拉伯语在右，两栏同步滚动。阿拉伯语从右向左读，公式仍从左向右读。
+![An offline reader pairs each English paragraph with its Simplified Chinese translation. The two language labels stay above their columns.](docs/html-preview.png)
 
-![离线网页的实际画面，左栏为英文，右栏为阿拉伯语，横向浅绿色公式行保留原来的顺序。](docs/html-preview.png)
+Choose **PDF** to annotate a page or cite a figure by page number. Choose **HTML** to resize the text and compare individual passages. For other language pairs, see the [Japanese PDF](docs/sample.en-ja.pdf) and [Arabic HTML reader](docs/sample.en-ar.html).
 
-## 复现这两个示例
+## Reproduce the examples
 
-翻译由运行技能的模型完成。下面的脚本只负责排版，示例已经附上译文，无需翻译服务或 API 密钥。在仓库根目录运行命令，使用 Python 3.10 或更新版本。
+The model translates the paper. The scripts below lay out material that has already been translated. Both examples include their translations, so you can rebuild them locally without a translation service or an API key.
 
-**生成 PDF** 需要 PyMuPDF。先准备页数相同、各页尺寸匹配的原文和译文。
+Run the commands from the repository root with Python 3.10 or later.
+
+### PDF
+
+The [original](docs/source-en.pdf) and [translated page](docs/target-zh.pdf) have the same dimensions. For longer papers, the two inputs must also have the same page count. The output preserves the appearance of existing annotations. Keep the original if you need to edit them later.
 
 ```bash
 python -m pip install "PyMuPDF>=1.26.6"
-python read-paper-bilingually/scripts/pair_pages.py docs/source-en.pdf docs/target-ja.pdf output.en-ja.pdf
+python read-paper-bilingually/scripts/pair_pages.py docs/source-en.pdf docs/target-zh.pdf output.en-zh.pdf
 ```
 
-**生成 HTML** 只用 Python 标准库。按[英阿示例数据](docs/pairs.en-ar.json)填写语言标签、栏名和逐段译文，公式行使用 `math`。复杂图表可以用 `figure` 行内嵌本地图片。
+### Offline HTML
+
+The reader uses the Python standard library. Each row in [the example data](docs/pairs.en-zh.json) holds a pair of passages, a formula or a figure with two captions. Keep [the graph](docs/energy-curve.png) beside the JSON file until you generate the reader. The finished HTML file works on its own.
 
 ```bash
-python read-paper-bilingually/scripts/build_reader.py docs/pairs.en-ar.json output.en-ar.html
+python read-paper-bilingually/scripts/build_reader.py docs/pairs.en-zh.json output.en-zh.html
 ```
 
-## 使用边界
+## Reading tips
 
-- 先试一页，确认目标语言、专业术语和公式都符合预期，再处理长文。扫描件的上下标、负号和跨栏内容需要对照原图核实。
-- 离线网页使用设备字体。若出现方框，请安装相应文字的字体或改用已嵌入字体的 PDF。
-- 这里的样例均为原创。处理未发表论文前，请确认所选模型环境符合保密要求。两个排版脚本均在本地读写文件。
+- Try one dense page first. Check terminology, minus signs and subscripts against the original, especially in scanned material.
+- If your browser shows empty squares, install a font for the target language or use the PDF with embedded fonts.
+- Before uploading unpublished research, check that your chosen model environment meets your confidentiality requirements. The two layout scripts run locally.
