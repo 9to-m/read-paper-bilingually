@@ -2,17 +2,23 @@
 
 Read a paper in your chosen language with the original in view. Each PDF spread pairs one source page with its translation. The offline HTML reader keeps corresponding paragraphs together as you scroll.
 
-[Illustrated guide](docs/Paper_Reading_Guide.pdf) · [English–Chinese PDF](docs/sample.en-zh.pdf) · [Offline HTML](docs/sample.en-zh.html) · [Skill instructions](read-paper-bilingually/SKILL.md)
+[Illustrated guide](docs/Paper_Reading_Guide.pdf) · [Full-resolution preview](docs/pdf-preview.png) · [Practice PDF](docs/sample.en-zh.pdf) · [Offline HTML](docs/sample.en-zh.html) · [Skill instructions](read-paper-bilingually/SKILL.md)
 
-## Try it with one page
+## Inside an annotated paper
 
-Upload [the English sample](docs/source-en.pdf), select the skill and use this prompt.
+[![A full page from the review by Lange et al. with the English original on the left and an annotated Simplified Chinese translation on the right. Figure 9 spans the top of each column.](docs/pdf-preview.png)](docs/pdf-preview.png)
 
-> Translate this page into Simplified Chinese. Keep the English original on the left and the translation on the right. Preserve the graph, equation numbers and figure captions. Give me a bilingual PDF.
+Start with **Figure 9**. The two panels show a Slater–Jastrow wave function and a lattice diagram. Then follow the blue highlight in section 2.7.1 across to the Chinese translation. The margin note explains the effect of exchanging two particles. Equations **(17)** and **(18)** keep their numbers and positions.
 
-![A PDF spread shows the English description of a two-level system on the left and its Simplified Chinese translation on the right. Equation (1) and the graph line up across the spread.](docs/pdf-preview.png)
+[Open the full-resolution image](docs/pdf-preview.png) to read the annotations. This is an uncropped screenshot of page 15 of the annotated edition, corresponding to page 14 of the original paper.
 
-Follow the orange dot in Figure 1. Both curves reach their minimum at θ = 0. The English and Chinese captions describe the same point, and the equation above each plot keeps its original number.
+> Hannah Lange, Anka Van de Walle, Atiye Abedinnia and Annabelle Bohrdt (2024). [From architectures to applications: a review of neural quantum states](https://doi.org/10.1088/2058-9565/ad7168). *Quantum Science and Technology* **9**, 040501. DOI 10.1088/2058-9565/ad7168. Original article © 2024 The Author(s), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bilingual edition adds a Simplified Chinese translation, highlights and margin notes.
+
+## Try it with your own paper
+
+> Translate this page into Simplified Chinese. Put the English original on the left and the translation on the right. Preserve the figures, captions and equation numbers. Highlight one key idea in both columns and explain it briefly in the margin.
+
+For a short practice run, upload [this separate one-page example](docs/source-en.pdf) about a two-level system. Compare your result with the [bilingual practice PDF](docs/sample.en-zh.pdf).
 
 ## Get started
 
@@ -32,15 +38,15 @@ Choose the language when you request the translation. To change it later, ask fo
 
 ## Read by paragraph
 
-Download the [HTML example](docs/sample.en-zh.html) and open it in a browser. The graph is embedded, so you can read it offline. The labels stay visible as you scroll, and each new pair starts on the same line even when one language takes more space.
+Download the [HTML version of the two-level example](docs/sample.en-zh.html) and open it in a browser. The graph is embedded, so you can read it offline. The labels stay visible as you scroll, and each new pair starts on the same line even when one language takes more space.
 
 ![An offline reader pairs each English paragraph with its Simplified Chinese translation. The two language labels stay above their columns.](docs/html-preview.png)
 
 Choose **PDF** to annotate a page or cite a figure by page number. Choose **HTML** to resize the text and compare individual passages. For other language pairs, see the [Japanese PDF](docs/sample.en-ja.pdf) and [Arabic HTML reader](docs/sample.en-ar.html).
 
-## Reproduce the examples
+## Rebuild the practice files
 
-The model translates the paper. The scripts below lay out material that has already been translated. Both examples include their translations, so you can rebuild them locally without a translation service or an API key.
+The model translates the paper. The scripts below lay out material that has already been translated. The commands use the two-level example, which includes its own translation. You can rebuild both formats locally without a translation service or an API key. The full Lange et al. paper is not bundled with this repository.
 
 Run the commands from the repository root with Python 3.10 or later.
 
