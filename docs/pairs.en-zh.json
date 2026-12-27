@@ -1,0 +1,31 @@
+{
+  "title": "Energy in a two-level system · 二能级系统的能量",
+  "source": {"lang": "en", "label": "English"},
+  "target": {"lang": "zh-Hans", "label": "简体中文"},
+  "rows": [
+    {
+      "kind": "heading",
+      "left": "Energy in a two-level system",
+      "right": "二能级系统的能量"
+    },
+    {
+      "left": "Let |0⟩ and |1⟩ be energy eigenstates with energies 0 and 1, respectively.",
+      "right": "设 |0⟩ 和 |1⟩ 是能量本征态，对应的能量分别为 0 和 1。"
+    },
+    {
+      "left": "For the trial state |\u2060ψ(θ)⟩ = cos θ |0⟩ + sin θ |1⟩, the mean energy is",
+      "right": "对于试探态 |\u2060ψ(θ)⟩ = cos θ |0⟩ + sin θ |1⟩，能量期望值为"
+    },
+    {
+      "kind": "math",
+      "left": "E(θ) = sin² θ     (1)",
+      "right": "E(θ) = sin² θ     (1)"
+    },
+    {
+      "kind": "figure",
+      "image": "energy-curve.png",
+      "left": "Fig. 1   The mean energy reaches its minimum at θ = 0, where the trial state coincides with the ground state |0⟩.",
+      "right": "图 1　能量期望值在 θ = 0 处达到最小值。\n此时，试探态与基态 |0⟩ 重合。"
+    }
+  ]
+}
