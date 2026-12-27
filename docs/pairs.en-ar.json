@@ -1,0 +1,12 @@
+{
+ "title": "Energy in a two-level system · الطاقة في نظام ذي مستويين",
+ "source": {"lang": "en", "label": "English", "dir":"ltr"},
+ "target": {"lang": "ar", "label": "العربية", "dir":"rtl"},
+ "rows": [
+    {"kind":"heading","left":"Energy in a two-level system","right":"الطاقة في نظام ذي مستويين"},
+    {"left":"The two energy levels are 0 and 1.","right":"قيمتا الطاقة في المستويين هما \u20660\u2069 و\u20661\u2069."},
+    {"left":"The angle θ controls the mixture of the two states.","right":"تتحكّم الزاوية \u2066θ\u2069 في نسبة المزج بين الحالتين."},
+    {"kind":"math","left":"E(θ) = sin² θ     (1)","right":"E(θ) = sin² θ     (1)"},
+    {"left":"The minimum occurs at θ = 0 on the interval [−π/2, π/2].","right":"تبلغ الطاقة قيمتها الصغرى على الفترة \u2066[−π/2,\u00a0π/2]\u2069 عند \u2066θ\u00a0=\u00a00\u2069."}
+ ]
+}
